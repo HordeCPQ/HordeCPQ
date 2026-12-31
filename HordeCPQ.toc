@@ -2,7 +2,7 @@
 ## Title: HordeCPQ
 ## Notes: Horde only. Session-based 2x5 and 3x5 battleground premades with synchronized queueing, dedicated session chat, role and spec tracking, and waiting lists.
 ## Author: miyanko (original Clean PvP Queue), modified for HordeCPQ
-## Version: v1.2.1
+## Version: 1.0.0
 ## Category: PvP
 ## IconTexture: Interface\Icons\INV_BannerPVP_01
 ## SavedVariables: HordeCPQDB
