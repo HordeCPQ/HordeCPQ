@@ -1,14 +1,14 @@
 # HordeCPQ
 
-A Horde version of Clean PvP Queue, used under the MIT License. Any Horde player can use it, and it runs on its own channel, separate from the original.  The original addon required an in-game invite to use by the author or one of his designess.  That requirement has been removed from this version.  Any Horde player can use it.
+A Horde version of Clean PvP Queue, used under the MIT License. The original addon required an in-game invite to use by the author or one of his designess.  That requirement has been removed from this version.  Any Horde player can use it.
 
 Download the latest release from the releases menu on the right, and unzip it to your \World of Warcraft\_forever_\Interface\AddOns folder, like any other addon.
-
-Build 2x5 or 3x5 battleground premades, find players with LFG and LFM and queue every party together on WoW Forever.
 
 From the original addon's readme:
 
 ---
+
+Build 2x5 or 3x5 battleground premades, find players with LFG and LFM and queue every party together on WoW Forever.
 
 - Organizes 2 or 3 parties inside one shared session with a dedicated session chat channel
 - Synchronizes battlemaster queues across party leaders and warns immediately if pops split
